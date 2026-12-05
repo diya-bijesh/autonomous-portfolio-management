@@ -1,9 +1,9 @@
 # Problem 10: Autonomous Portfolio Management System
 
-**Candidate Name:** [Full Name]
-**Institution & Roll Identifier:** [College Name | Roll Number]
-**GitHub Repository Link:** [URL]
-**Target Commit Hash:** [SHA]
+**Candidate Name:** Diya Bijesh
+**Institution & Roll Identifier:** 23BDS0295
+**GitHub Repository Link:** https://github.com/diya-bijesh/autonomous-portfolio-management
+**Target Commit Hash:** dbfb43db443b02da59f9668723f535b0679ccf9a
 
 ## 1. Problem Definition
 
