@@ -1,0 +1,20 @@
+{
+  "name": "yubi-challenge",
+  "private": true,
+  "workspaces": [
+    "src/*"
+  ],
+  "devDependencies": {
+    "@types/bun": "1.4.5",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p . && bun run --cwd src/web typecheck",
+    "test": "bun test tests",
+    "evaluate": "bun run --cwd src/api evaluate",
+    "api": "bun run --cwd src/api start",
+    "web": "bun run --cwd src/web start",
+    "build": "bun run --cwd src/web build",
+    "dev": "bun run --cwd src/api dev & bun run --cwd src/web dev"
+  }
+}

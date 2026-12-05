@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+
+# build output
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# runtime data (SQLite written by runs)
+data/
+
+# local notes, never committed
+explainer.md
+
+# env and secrets
+.env
+.env*.local
+
+# logs and OS cruft
+*.log
+.DS_Store
